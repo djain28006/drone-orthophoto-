@@ -1,0 +1,99 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/build/
+frontend/.vite/
+.npm/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V3
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Dataset files — too large for GitHub
+datasets/
+data/
+*.tif
+*.tiff
+
+# Images — dataset images, test images, debug outputs
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.bmp
+
+# Model weights — too large for GitHub (best_model.pth is ~463 MB)
+*.pth
+*.pt
+*.onnx
+*.ckpt
+*.safetensors
+
+# Training / evaluation logs
+*.log
+logs/
+wandb/
+mlruns/
+runs/
+
+# Generated outputs from inference / debug
+backend/outputs/
+backend/uploads/
+models/deeplabv3_results/debug/
+models/deeplabv3_results/plots/
+models/deeplabv3_results/ppt_graphs/
+models/deeplabv3_results/reports/
+
+# One-off diagnostic / scratch scripts
+scratch/
+
+# TensorBoard
+tensorboard_logs/
+tb_logs/
+
+# Temporary
+tmp/
+temp/
+
+# Coverage
+.coverage
+htmlcov/
+.pytest_cache/
